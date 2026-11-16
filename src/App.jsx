@@ -34,7 +34,7 @@ function App() {
 
             <div className="brand-text">
               <strong>Hlengiwe Mvemve</strong>
-              <span> Junior Full Stack Developer</span>
+              <span> Junior Software Developer</span>
             </div>
           </a>
 
@@ -114,10 +114,9 @@ function App() {
               </h2>
 
               <p className="hero-description">
-                Aspiring Software Developer with practical experience
-                in building web applications, maintaining systems and
-                working with modern technologies. Passionate about clean
-                code, problem solving and delivering impactful solutions.
+                I’m a software developer with a National Diploma in ICT Applications Development
+                and practical experience in web development, application maintenance, and database
+                technologies. I enjoy solving problems, building useful digital solutions, and continuously improving my development skills.
               </p>
 
 
